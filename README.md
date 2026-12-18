@@ -9,14 +9,14 @@ Google サイト（https://sites.google.com/site/johoeportfolio/home ）から�
 | `kyozai.html` | 情報Ⅰ教材、社会と情報 教材 |
 | `icte2018.html` | 研究発表データ（2016〜2020年） |
 | `assets/style.css` | デザイン（色は先頭の `:root` で変更できます） |
-| `assets/site.js` | 目次と検索 |
+| `assets/site.js` | 目次と、教材ページの検索 |
 
 ## 活動を追加する
 
 `index.html` の該当年度の見出し（`<h2>`）のすぐ下に、次のまとまりを貼り付けて書き換えます。
 
 ```html
-<article class="entry" data-s>
+<article class="entry">
 <p class="date">2027/1/10</p>
 <div class="what">
 <h3>研究会の名前 <a class="pill" href="https://example.com/" target="_blank" rel="noopener">大会サイト</a></h3>
