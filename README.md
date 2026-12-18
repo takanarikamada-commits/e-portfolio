@@ -5,7 +5,7 @@ Google サイト（https://sites.google.com/site/johoeportfolio/home ）から�
 
 | ファイル | 内容 |
 | --- | --- |
-| `index.html` | はじめに（履歴・年度ごとの活動・学術論文・このサイトについて） |
+| `index.html` | はじめに（年度ごとの活動・学術論文・履歴・このサイトについて） |
 | `kyozai.html` | 情報Ⅰ教材、社会と情報 教材 |
 | `icte2018.html` | 研究発表データ（2016〜2020年） |
 | `assets/style.css` | デザイン（色は先頭の `:root` で変更できます） |
